@@ -1,0 +1,73 @@
+/* General */
+body {
+  background-color: #f0f4f8;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Pantallas */
+.screen {
+  display: none;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  max-width: 800px;
+  margin: 40px auto;
+}
+.screen.active {
+  display: block;
+}
+
+/* Títulos */
+h1, h3 {
+  color: #1f3c88;
+  font-weight: 600;
+}
+
+/* Botones */
+.btn {
+  border-radius: 8px;
+  font-weight: 500;
+  min-width: 130px;
+}
+.btn-primary { background-color: #1f3c88; border-color: #1f3c88; }
+.btn-primary:hover { background-color: #162c5a; border-color: #162c5a; }
+.btn-success { background-color: #28a745; }
+.btn-warning { background-color: #ffc107; }
+.btn-outline-danger { border-color: #dc3545; color: #dc3545; }
+.btn-outline-danger:hover { background-color: #dc3545; color: #fff; }
+
+/* Listas */
+#medications-container li, #history-container li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  background-color: #f9f9f9;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+#medications-container li:hover, #history-container li:hover {
+  transform: translateY(-2px);
+}
+
+/* Forms */
+form .form-control, form .form-select {
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #medications-container li, #history-container li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  #medications-container li button {
+    margin-top: 10px;
+    align-self: flex-end;
+  }
+}
